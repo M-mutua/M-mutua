@@ -9,15 +9,16 @@ My goal is always to understand the fundamentals first, then build solutions tha
 
 ## Currently
 
-I'm currently exploring backend development with ASP.NET Core, while spending quite some late nights solving CTF challenges. Understanding how systems are attacked has become one of my favourite ways to learn how to build them more securely.
+I'm currently exploring AI-assisted developer tooling and MCP integrations, local-first Flutter applications, and backend systems that connect software with hardware and real-world services. I am also spending late nights in the pentest lab and CTF environments, learning how systems fail so I can build and break them more responsibly.
 
 **Current areas of focus:**
 
-- Mobile application engineering with Flutter
-- Backend development using ASP.NET Core
-- Secure software engineering principles
-- Cybersecurity and offensive security fundamentals
-- Software architecture and system design
+- Flutter and local-first mobile application engineering
+- MCP servers and AI-assisted workflows
+- ASP.NET Core and TypeScript backend development
+- IoT, sensor gateways, Supabase, and M-Pesa integrations
+- Penetration testing and cybersecurity fundamentals
+- Secure software architecture and system design
 
 ---
 
@@ -88,12 +89,14 @@ These are the ideas that shape how I approach software development.
 
 ## Some Projects
 
-| Project          | Description                                                                                                                                                                                                          | Stack                        | Link             |
-| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ---------------- |
-| **NeuralBridge** | AI powered communication platform that translates sign language gestures into text and speech.<br><br>Focused on accessibility, machine learning integration, and real time gesture interpretation.                  | Flutter • Django | TBProvided       |
-| **TruStellar**   | A blockchain backed smart agreement platform that enables secure digital contracts through staking, evidence based dispute resolution, and reputation scoring. It helps individuals and businesses transact with greater trust by combining automated workflows with verifiable accountability. | Next.js, Tailwind CSS, shadcn/ui • FastAPI (Python) • Stellar Testnet (Blockchain) | TBProvided (<_>) |
-| **StudySquare**  | Collaborative learning platform designed to help students organize study materials, share resources, and improve academic collaboration.<br><br>Built with maintainability and user experience in mind.              | Flutter • Firebase           | TBProvided       |
-
+| Project | Description | Stack | Link |
+| --- | --- | --- | --- |
+| **NeuralBridge** | AI-powered communication platform that translates sign language gestures into text and speech.<br><br>Focused on accessibility, real-time interpretation, and practical machine learning integration. | Flutter • Django • AI/ML | [Repository](https://github.com/M-mutua/NeuralBridge-Mobile) |
+| **TruStellar** | Blockchain-backed smart agreement platform for secure digital contracts, staking, evidence-based dispute resolution, and reputation scoring. | Next.js • Tailwind CSS • shadcn/ui • FastAPI • Stellar Testnet | [Frontend](https://github.com/M-mutua/truestellar-frontend) |
+| **Ngao** | Local-first personal finance protection app for planning KES allocations, managing spending triggers, and creating deliberate friction around risky spending moments. | Flutter • Dart • Local persistence | [Repository](https://github.com/M-mutua/ngao) |
+| **Ripple MCP** | Model Context Protocol tooling for integrating Ripple or XRP Ledger capabilities into AI-assisted workflows and developer tooling. | MCP • TypeScript/Node.js | Private project |
+| **ParkSense Kenya** | Smart parking system combining sensor occupancy, QR tickets, Supabase workflows, M-Pesa payments, and a live availability dashboard. | Supabase • PostgreSQL • Python • Arduino • M-Pesa | [Repository](https://github.com/M-mutua/parksense-be) |
+| **Tickopedia Market** | Data-focused market and prediction-platform project built around a modern Next.js application architecture. | Next.js • TypeScript • pnpm | [Repository](https://github.com/M-mutua/tickopedia-market) |
 
 Each project is intended to demonstrate not only what I can build, but also how I approach software architecture, maintainability, and solving practical problems.
 
