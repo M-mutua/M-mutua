@@ -91,12 +91,12 @@ These are the ideas that shape how I approach software development.
 
 | Project | Description | Stack | Link |
 | --- | --- | --- | --- |
-| **NeuralBridge** | AI-powered communication platform that translates sign language gestures into text and speech.<br><br>Focused on accessibility, real-time interpretation, and practical machine learning integration. | Flutter • Django • AI/ML | [Repository](https://github.com/M-mutua/NeuralBridge-Mobile) |
+| **NeuralBridge** | AI-powered communication platform that translates sign language gestures into text and speech.<br><br>Focused on accessibility, real-time interpretation, and practical machine learning integration. | Flutter • Django • AI/ML | PRIVATE |
 | **TruStellar** | Blockchain-backed smart agreement platform for secure digital contracts, staking, evidence-based dispute resolution, and reputation scoring. | Next.js • Tailwind CSS • shadcn/ui • FastAPI • Stellar Testnet | [Frontend](https://github.com/M-mutua/truestellar-frontend) |
 | **Ngao** | Local-first personal finance protection app for planning KES allocations, managing spending triggers, and creating deliberate friction around risky spending moments. | Flutter • Dart • Local persistence | [Repository](https://github.com/M-mutua/ngao) |
 | **Ripple MCP** | Model Context Protocol tooling for integrating Ripple or XRP Ledger capabilities into AI-assisted workflows and developer tooling. | MCP • TypeScript/Node.js | Private project |
 | **ParkSense Kenya** | Smart parking system combining sensor occupancy, QR tickets, Supabase workflows, M-Pesa payments, and a live availability dashboard. | Supabase • PostgreSQL • Python • Arduino • M-Pesa | [Repository](https://github.com/M-mutua/parksense-be) |
-| **Tickopedia Market** | Data-focused market and prediction-platform project built around a modern Next.js application architecture. | Next.js • TypeScript • pnpm | [Repository](https://github.com/M-mutua/tickopedia-market) |
+| **Tickopedia Market** | Data-focused market and prediction-platform project built around a modern Next.js application architecture. | Next.js • TypeScript • pnpm | PRIVATE |
 
 Each project is intended to demonstrate not only what I can build, but also how I approach software architecture, maintainability, and solving practical problems.
 
